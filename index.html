@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Registration Form</title>
+  <style>
+    body {
+      font-family: Arial;
+      background: #eee;
+      text-align: center;
+    }
+    form {
+      background: #fff;
+      padding: 15px;
+      width: 250px;
+      margin: auto;
+      border-radius: 8px;
+    }
+    input, button {
+      width: 100%;
+      padding: 8px;
+      margin: 8px 0;
+    }
+    button {
+      background: green;
+      color: #fff;
+      border: 0;
+    }
+  </style>
+</head>
+<body>
+  <h2>Registration Form</h2>
+  <form action="register.php" method="post">
+    <input type="text" name="username" placeholder="Username" required>
+    <input type="password" name="password" placeholder="Password" required>
+    <input type="password" name="confirm" placeholder="Confirm Password" required>
+    <button type="submit">Register</button>
+  </form>
+</body>
+</html>
